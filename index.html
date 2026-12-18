@@ -10,27 +10,28 @@
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#FBF6EC;color:#2E2A22;font:17px/1.6 'Nunito Sans',system-ui,sans-serif}
-main{max-width:1000px;margin:0 auto;padding:clamp(32px,6vw,72px) max(5vw,16px)}
+main{max-width:1160px;margin:0 auto;padding:clamp(32px,6vw,72px) max(5vw,16px)}
 h1{font:700 clamp(32px,5vw,48px)/1.08 Fraunces,Georgia,serif;margin:18px 0 10px}
 .logo{height:72px;border-radius:12px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px}
 a.card{display:block;background:#fff;border-radius:28px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 1px 0 #E6D6B4}
 a.card:hover,a.card:focus-visible{outline:3px solid #E8AE2E;outline-offset:3px}
 .sw{display:flex;height:120px}.sw span{flex:1}
 .card div.t{padding:18px 22px 22px}
 .card strong{display:block;font:700 24px/1.2 Fraunces,Georgia,serif}
 .note{margin-top:28px;font-size:14px;color:#6B5E48}
-@media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
 <main>
 <img class="logo" src="img/logo-gloed.jpg" alt="B&amp;B Bergdal">
 <h1>Ontwerpvoorstel nieuwe website</h1>
-<p>Twee varianten voor de vernieuwde website van B&amp;B Bergdal in Gits. Alle teksten, prijzen en foto's komen van de huidige site.</p>
+<p>Drie varianten voor de vernieuwde website van B&amp;B Bergdal in Gits. Alle teksten, prijzen en foto's komen van de huidige site.</p>
 <div class="grid">
 <a class="card" href="variant-1.html"><div class="sw"><span style="background:#F4B728"></span><span style="background:#F08A4B"></span><span style="background:#3F6B3A"></span><span style="background:#FFF8EA"></span><span style="background:#16203A"></span></div><div class="t"><strong>Variant 1 – zonnig</strong>Warme zonnige kleuren met bloem- en zonmotieven.</div></a>
 <a class="card" href="variant-2.html"><div class="sw"><span style="background:#FBF6EC"></span><span style="background:#F2E4C6"></span><span style="background:#E8AE2E"></span><span style="background:#16203A"></span></div><div class="t"><strong>Variant 2 – rustig</strong>Eén rustig kleurenpalet, met golven, bogen en ronde vormen.</div></a>
+<a class="card" href="variant-3.html"><div class="sw"><span style="background:#F3F5EF"></span><span style="background:#DCE3D3"></span><span style="background:#2F3A2C"></span><span style="background:#B5562B"></span></div><div class="t"><strong>Variant 3 – galerie in het groen</strong>Rustig en verfijnd, met foto's ingelijst als kunst. Kleuren uit het cortenstaal, de hortensia's en het keramiek.</div></a>
 </div>
 <p class="note">Dit is een ontwerpvoorstel (mockup), niet de officiële website van B&amp;B Bergdal. Het contactformulier verstuurt niets.</p>
 </main>
